@@ -106,4 +106,9 @@ These projects reflect my interest in understanding how physical infrastructure,
 
 [`SunPath-IT-Security-Header-Hardening`](https://github.com/cbueker-it/sunpath-it-security-header-hardening): Live WordPress security hardening, includes HTTP security header configuration through `.htaccess`, verification of an security assessment improvement.
 
+
+**Technology Frameworks**
+
+[`The-ROCK-Technology-Framework`](https://github.com/cbueker-it/the-rock-technology-framework): Community-driven, biblically grounded seven-level framework for developing reliable, secure, and scalable IT environments that support in-person ministry, church operations, and the Great Commission.
+
 [My LinkedIn Profile](https://linkedin.com/in/christopherbueker)
