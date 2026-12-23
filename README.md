@@ -6,15 +6,15 @@ My background brings together IT infrastructure and digital marketing, allowing 
 
 **Areas of Focus**
 
-- Data Center Infrastructure and Operations
-- Environmental Monitoring and Cooling Fundamentals
-- Enterprise Monitoring and Incident Response
 - Networking and Connectivity
 - IT Infrastructure Operations
 - Structured Troubleshooting
 - Operating System Deployment
 - Endpoint Support
 - Windows and Linux Administration
+- Data Center Infrastructure and Operations
+- Environmental Monitoring and Cooling Fundamentals
+- Enterprise Monitoring and Incident Response
 - Technical Documentation
 - WordPress and Web Infrastructure
 - Technical SEO and GEO/AEO
