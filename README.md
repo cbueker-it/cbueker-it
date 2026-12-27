@@ -111,4 +111,8 @@ These projects reflect my interest in understanding how physical infrastructure,
 
 [`The-ROCK-Technology-Framework`](https://github.com/cbueker-it/the-rock-technology-framework): Community-driven, biblically grounded seven-level framework for developing reliable, secure, and scalable IT environments that support in-person ministry, church operations, and the Great Commission.
 
+**Biblical Theology and Ministry**
+
+[`Foundations-of-Biblical-Theology`](https://github.com/cbueker-it/foundations-of-biblical-theology): Ongoing documentation of my biblical knowledge, theological understanding, Christian doctrine, and practical application of Scripture.
+
 [My LinkedIn Profile](https://linkedin.com/in/christopherbueker)
