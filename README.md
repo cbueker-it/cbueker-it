@@ -115,4 +115,6 @@ These projects reflect my interest in understanding how physical infrastructure,
 
 [`Foundations-of-Biblical-Theology`](https://github.com/cbueker-it/foundations-of-biblical-theology): Ongoing documentation of my biblical knowledge, theological understanding, Christian doctrine, and practical application of Scripture.
 
+[`Plainclothes-Ministries-Outreach-Methodology`](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology): Ongoing documentation of our methodologies for local and digital evangelism, relational outreach, and sustainable ministry development.
+
 [My LinkedIn Profile](https://linkedin.com/in/christopherbueker)
