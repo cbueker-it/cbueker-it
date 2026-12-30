@@ -115,8 +115,12 @@ These projects reflect my interest in understanding how physical infrastructure,
 
 [`Foundations-of-Biblical-Theology`](https://github.com/cbueker-it/foundations-of-biblical-theology): Ongoing documentation of my biblical knowledge, theological understanding, Christian doctrine, and practical application of Scripture.
 
-[`Plainclothes-Ministries-Vision-Mission`](https://github.com/cbueker-it/plainclothes-ministries-vision-mission): Documentation of our ministry identity, personal testimonies, shared calling, biblical foundations, outreach objectives and long-term vision for local ministry and evangelism.
+[`Plainclothes-Ministries-Vision-Mission`](https://github.com/cbueker-it/plainclothes-ministries-vision-mission): Documentation of our ministry identity, personal testimonies, shared calling, biblical foundations, outreach objectives and long-term vision.
 
-[`Plainclothes-Ministries-Outreach-Methodology`](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology): Ongoing documentation of our methodologies for local and digital evangelism, relational outreach, and sustainable ministry development.
+[`Plainclothes-Ministries-Outreach-Methodology`](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology): Documentation of our local and digital evangelism practices, relational outreach, financial accountability and sustainable ministry development.
+
+[`Plainclothes-Ministries-Mission-Discovery`](https://github.com/cbueker-it/plainclothes-ministries-mission-discovery): Public-facing ministry introduction and central resource for discovering, connecting with and supporting Plainclothes Ministries.
+
+[`Plainclothes-Ministries-Sharing-Resources`](https://github.com/cbueker-it/plainclothes-ministries-sharing-resources): Downloadable social media graphics, printable flyers and connection cards that facilitate community awareness and independent distribution.
 
 [My LinkedIn Profile](https://linkedin.com/in/christopherbueker)
