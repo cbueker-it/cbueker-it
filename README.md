@@ -123,4 +123,6 @@ These projects reflect my interest in understanding how physical infrastructure,
 
 [`Plainclothes-Ministries-Sharing-Resources`](https://github.com/cbueker-it/plainclothes-ministries-sharing-resources): Downloadable social media graphics, printable flyers and connection cards that facilitate community awareness and independent distribution.
 
+[`Plainclothes-Ministries-Connections-Partnerships`](https://github.com/cbueker-it/plainclothes-ministries-connections-partnerships/): Ongoing documentation of Christian resources, ministry connections, reciprocal ministry recognition and interdenominational partnerships.
+
 [My LinkedIn Profile](https://linkedin.com/in/christopherbueker)
